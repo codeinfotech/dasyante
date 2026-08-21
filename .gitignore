@@ -1,0 +1,64 @@
+# --- secrets: never commit ---
+.env
+.env.*
+**/.env
+**/.env.local
+!.env.example
+!**/.env.example
+
+# Deploy snapshot carries live secrets (api/.env, website/.env.local)
+*_deploy_snapshot/
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.eggs/
+*.pyo
+*.pyd
+*.so
+*.dylib
+dist/
+build/
+
+# virtual environments
+.venv/
+venv/
+env/
+.eval_venv/
+
+# test / lint cache
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- node / next ---
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- os / editor ---
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- misc ---
+*.log
+logs/
+*.tmp
+*.bak
+*.orig
+scratch/
+.firecrawl/
